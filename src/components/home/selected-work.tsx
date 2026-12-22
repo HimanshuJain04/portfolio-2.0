@@ -3,6 +3,7 @@ import Image from "next/image";
 import Link from "next/link";
 import { FiArrowUpRight } from "react-icons/fi";
 import { SectionHeading } from "../common/section-heading";
+import { ArchitectureCover } from "../work/architecture-cover";
 
 function WorkCard({ c }: { c: CaseStudy }) {
   return (
@@ -10,15 +11,16 @@ function WorkCard({ c }: { c: CaseStudy }) {
       href={`/work/${c.slug}`}
       className="group flex flex-col gap-4 rounded-xl border border-black/10 dark:border-white/10 bg-black/[0.02] dark:bg-white/[0.03] p-5 transition hover:border-black/25 dark:hover:border-white/25"
     >
-      {/* cover — screenshot when available, else an intentional placeholder */}
       {c.cover ? (
         <div className="relative aspect-[16/9] w-full overflow-hidden rounded-lg ring-1 ring-black/10 dark:ring-white/10">
           <Image src={c.cover} alt={`${c.name} preview`} fill className="object-cover" />
         </div>
+      ) : c.confidential ? (
+        <ArchitectureCover flows={c.architecture.flows} />
       ) : (
         <div className="flex aspect-[16/9] w-full items-center justify-center rounded-lg border border-dashed border-black/15 dark:border-white/15 bg-black/[0.015] dark:bg-white/[0.02]">
           <span className="font-mono text-xs text-neutral-400 dark:text-neutral-600">
-            {c.confidential ? "confidential · diagram only" : "screenshot coming"}
+            screenshot coming
           </span>
         </div>
       )}

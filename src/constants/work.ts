@@ -62,7 +62,7 @@ export const CASE_STUDIES: CaseStudy[] = [
     cardBlurb:
       "Built the core of a Web3 ticketing platform — six Next.js apps, a versioned API, and a React Native scanner — turning each ticket into a compressed Solana NFT, with Stripe payments and Seats.io seat maps.",
     keyTech: ["Next.js", "Solana", "Stripe", "React Native"],
-    cover: "/images/work/mintix-dashboard-performance.png",
+    cover: "/images/work/mintix-home.png",
     glance: [
       { label: "Role", value: "Founding Engineer" },
       { label: "Surfaces", value: "6 web apps + RN scanner" },
@@ -136,10 +136,10 @@ export const CASE_STUDIES: CaseStudy[] = [
       },
     ],
     gallery: [
-      "/images/work/mintix-home.png",
       "/images/work/mintix-events.png",
       "/images/work/mintix-ticket-types.png",
       "/videos/work/mintix-tickets.mp4",
+      "/images/work/mintix-dashboard-performance.png",
       "/images/work/mintix-dashboard-policies.png",
       "/images/work/mintix-landing.png",
     ],
