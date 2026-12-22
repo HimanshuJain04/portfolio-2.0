@@ -2,6 +2,7 @@ import { KEYWORDS } from "@/constants/seo";
 import { GoogleAnalytics } from "@next/third-parties/google";
 import type { Metadata, Viewport } from "next";
 import { CustomThemeProvider } from "./CustomThemeProvider";
+import { geistMono, geistSans } from "./fonts";
 import "./globals.css";
 
 const siteUrl = "https://www.himanshu.works";
@@ -57,16 +58,20 @@ export const metadata: Metadata = {
     },
   },
   category: "Technology",
+  // Tab/app icons generated from the profile logo (src/app/icon.png +
+  // src/app/apple-icon.png). Referenced explicitly because defining `icons`
+  // for the manifest link otherwise suppresses the file-convention injection.
   icons: {
-    icon: "/favicon.ico",
+    icon: "/icon.png",
+    apple: "/apple-icon.png",
     other: [{ rel: "manifest", url: "/site.webmanifest" }],
   },
 };
 
 export const viewport: Viewport = {
   themeColor: [
-    { media: "(prefers-color-scheme: light)", color: "#ffffff" },
-    { media: "(prefers-color-scheme: dark)", color: "#000000" },
+    { media: "(prefers-color-scheme: light)", color: "#fafafa" },
+    { media: "(prefers-color-scheme: dark)", color: "#0a0a0a" },
   ],
 };
 
@@ -76,8 +81,12 @@ export default function RootLayout({
   children: React.ReactNode;
 }>) {
   return (
-    <html lang="en" suppressHydrationWarning>
-      <body suppressHydrationWarning>
+    <html
+      lang="en"
+      suppressHydrationWarning
+      className={`${geistSans.variable} ${geistMono.variable}`}
+    >
+      <body className="font-sans antialiased" suppressHydrationWarning>
         <CustomThemeProvider>
           <main>{children}</main>
         </CustomThemeProvider>
