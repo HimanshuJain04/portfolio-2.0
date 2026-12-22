@@ -38,7 +38,7 @@ export const EXPERIENCE: Experience[] = [
     type: "Full-time",
     href: "https://mintixapp.com",
     highlights: [
-      "Sole engineer — built the web app, organizer dashboard, React Native iOS scanner, and backend from scratch.",
+      "Built the user and organizer web apps, the admin dashboard, the React Native scanner, and the backend API from scratch.",
       "Designed the on-chain minting pipeline (Solana + Metaplex) that turns each ticket into an NFT.",
       "Wired Stripe payments end-to-end into the ticket purchase → mint flow.",
       "Shipped the full ticketing flow — purchase, seat selection, NFT minting, and mobile check-in — ahead of the company's launch.",
@@ -66,11 +66,11 @@ export const EXPERIENCE: Experience[] = [
     to: "Present",
     type: "Freelance",
     highlights: [
-      "Built an internal work-management platform — a flexible, ClickUp-style workspace — for a Singapore-based company.",
-      "Owned it full-stack: a flexible custom-field data model, permissions, and real-time updates.",
+      "Built a multi-module internal operations platform — projects, time tracking, sales pipeline, and finance — for a Singapore-based company.",
+      "Led it full-stack across a type-safe monorepo: shared schema and API contracts, per-feature access control, and two-way Google Calendar sync.",
       "Delivered production features across international client projects, alongside my full-time roles.",
     ],
-    stack: ["Next.js", "Node.js", "PostgreSQL", "Drizzle"],
+    stack: ["Next.js", "Hono", "PostgreSQL", "Drizzle"],
     caseStudySlug: "work-management",
   },
 ];
