@@ -149,21 +149,21 @@ export const CASE_STUDIES: CaseStudy[] = [
     slug: "work-management",
     index: "02",
     name: "Internal Operations Platform",
-    role: "Freelance · Lead Full-stack Engineer",
+    role: "Freelance · Full-stack Engineer",
     tagline:
       "A multi-module internal portal for a company's day-to-day operations — projects and tasks, time and leave, sales pipeline, and finance.",
     period: "2026",
     confidential: true,
-    note: "Built for a client via freelance; the product and company are confidential, so this is described by its architecture, not its screens. I was the lead engineer on a three-person team.",
+    note: "Built for a client via freelance; the product and company are confidential, so this is described by its architecture, not its screens. I worked on it as a freelance full-stack engineer, as part of a small team.",
     cardBlurb:
-      "Lead engineer on a 20+ module internal portal — project and task management, time tracking with Google Calendar sync, a sales pipeline, and finance tooling, over one type-safe monorepo.",
+      "Freelance full-stack engineer on a 20+ module internal portal — project and task management, time tracking with Google Calendar sync, a sales pipeline, and finance tooling, over one type-safe monorepo.",
     keyTech: ["Next.js", "Hono", "PostgreSQL", "Drizzle"],
     cover: undefined,
     glance: [
-      { label: "Role", value: "Lead full-stack engineer" },
+      { label: "Role", value: "Full-stack engineer" },
       { label: "Client", value: "Singapore · confidential" },
       { label: "Scope", value: "20+ modules · web · API" },
-      { label: "Team", value: "3 engineers (lead)" },
+      { label: "Team", value: "Small team · freelance" },
     ],
     owned: [
       "Shared backend contract: Drizzle schema, Zod validators, and API types consumed by both the web app and the Hono API.",

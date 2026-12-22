@@ -67,7 +67,7 @@ export const EXPERIENCE: Experience[] = [
     type: "Freelance",
     highlights: [
       "Built a multi-module internal operations platform — projects, time tracking, sales pipeline, and finance — for a Singapore-based company.",
-      "Led it full-stack across a type-safe monorepo: shared schema and API contracts, per-feature access control, and two-way Google Calendar sync.",
+      "Worked on it full-stack across a type-safe monorepo: shared schema and API contracts, per-feature access control, and two-way Google Calendar sync.",
       "Delivered production features across international client projects, alongside my full-time roles.",
     ],
     stack: ["Next.js", "Hono", "PostgreSQL", "Drizzle"],
