@@ -3,6 +3,7 @@ import { btnGhost } from "@/lib/ui";
 import Link from "next/link";
 import { Fragment } from "react";
 import { FiArrowLeft, FiArrowRight, FiArrowUpRight } from "react-icons/fi";
+import { GalleryItem } from "./gallery-item";
 
 function Block({
   label,
@@ -194,13 +195,7 @@ export function CaseStudyView({
           {study.gallery && study.gallery.length > 0 ? (
             <div className="grid gap-3 sm:grid-cols-2">
               {study.gallery.map((src) => (
-                // eslint-disable-next-line @next/next/no-img-element
-                <img
-                  key={src}
-                  src={src}
-                  alt={`${study.name} screenshot`}
-                  className="w-full rounded-lg ring-1 ring-black/10 dark:ring-white/10"
-                />
+                <GalleryItem key={src} src={src} name={study.name} />
               ))}
             </div>
           ) : (
